@@ -1,0 +1,15 @@
+.legal-link,#legal-info button{border:0;background:none;box-shadow:none;padding:6px;color:#191919;font:16px/1 VT323,monospace;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.home-pane .legal-link{position:absolute;bottom:2px;right:6px;z-index:10;color:white;text-shadow:0 1px 3px #000,0 0 2px #111,1px 1px 1px #111}
+.console-top .legal-link{position:absolute;right:0;top:0;padding:3px 1px}
+.console:has(.home-pane:not([hidden])) .console-top .legal-link{display:none}
+.entry-body .legal-link{margin:4px auto 16px}
+#legal-info{margin:auto;padding:24px;width:min(365px,92vw);max-height:90dvh;overflow:auto;background:#181f32;color:#fff;border:0;font:16px/1.45 Arial,sans-serif}
+#legal-info::backdrop{background:#080912aa}
+#legal-info h2{margin:0;font:30px/1 VT323,monospace}
+#legal-info p{margin:14px 0}
+#legal-info address{font-style:normal}
+#legal-info a,#legal-info button,.booking-note a{color:inherit;text-decoration:underline;overflow-wrap:anywhere}
+#legal-info form{text-align:right}
+#legal-info button{font-size:19px}
+.contact-details .booking-note{margin:12px 0 0;font:16px/1.4 Arial,sans-serif}
+@media(max-width:370px){.console-top:has(.legal-link){justify-content:flex-start}}
