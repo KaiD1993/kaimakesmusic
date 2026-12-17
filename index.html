@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#c7c9cb">
+  <meta name="description" content="Welcome to the independent music archive of Kai Makes Music.">
+  <title>Kai Makes Music — Enter</title>
+  <link rel="icon" href="assets/kai-logo.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/legal.css">
+</head>
+<body class="entry-body">
+  <main class="entry entry-language">
+    <div class="entry-art">
+      <div class="entry-logo-wrap entry-eye-logo"><img class="entry-logo-img" src="assets/index-pixel-eye.png" alt="Pixelgrafik von Kais Auge"></div>
+    </div>
+    <div class="entry-content">
+      <h1 class="sr-only">Kai Makes Music</h1>
+      <span class="entry-logo-shadow"><img class="entry-original-logo" src="assets/kai-logo.png" alt="Kai Makes Music Logo"></span>
+      <p class="entry-credit" data-i18n="region">PLEASE SELECT YOUR REGION:</p>
+      <div class="region-grid" id="region-grid" role="group" aria-label="Region and language"></div>
+      <div id="belgium-languages" class="belgium-languages" hidden><span data-i18n="belgiumChoice">SELECT LANGUAGE:</span><button type="button" class="metal-button" data-lang="fr">FRANÇAIS</button><button type="button" class="metal-button" data-lang="nl">NEDERLANDS</button><button type="button" class="metal-button" data-lang="de">DEUTSCH</button></div>
+    </div>
+  </main>
+  <button class="legal-link" type="button" aria-haspopup="dialog" aria-controls="legal-info">Impressum</button>
+  <script src="assets/translations.js"></script>
+  <script src="assets/i18n.js"></script>
+  <dialog id="legal-info" aria-labelledby="legal-title" lang="de">
+    <h2 id="legal-title">Impressum</h2>
+    <p>Betreiber dieser privaten Website</p>
+    <address>Kai Danzberg<br>Trojanstr. 1<br>30177 Hannover<br>Germany</address>
+    <p><a href="mailto:kaimakesmusic93@gmail.com">kaimakesmusic93@gmail.com</a></p>
+    <form method="dialog"><button autofocus>Schließen</button></form>
+  </dialog>
+  <script src="assets/legal.js"></script>
+</body>
+</html>

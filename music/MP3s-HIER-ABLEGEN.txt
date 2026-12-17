@@ -1,0 +1,3 @@
+Lege hier deine MP3s ab. Der Player spielt nur nach einem Klick auf Play.
+Nach Änderungen den Playlist-Generator im Website-Hauptordner starten, damit
+die MP3-Dateien auch auf der veröffentlichten Website gefunden werden.

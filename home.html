@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#c7c9cb">
+  <meta name="description" content="The Kai Makes Music archive — independent remixes, edits and fan-made music.">
+  <title>Kai Makes Music — Home</title>
+  <link rel="icon" href="assets/kai-logo.png">
+  <link rel="stylesheet" href="assets/site.css?v=four-fixes-1">
+  <link rel="stylesheet" href="assets/legal.css">
+</head>
+<body class="console-body">
+  <main class="console">
+    <header class="console-top">
+      <a href="#home" class="metal-brand" aria-label="Home"><span class="brand-kai">KAI</span><span class="brand-makes">MAKES</span><span class="brand-music">MUSIC</span></a>
+      <span class="screen-mode sr-only" id="screen-mode">HI-FI</span>
+      <button class="legal-link" type="button" aria-haspopup="dialog" aria-controls="legal-info">Impressum</button>
+    </header>
+    <div class="screen">
+      <section class="screen-pane home-pane" data-page="home" aria-labelledby="home-title">
+        <div class="tile-wall" aria-hidden="true">
+          <div class="tone tone-1"><div class="tile-pattern"></div></div>
+          <div class="tone tone-2"><div class="tile-pattern"></div></div>
+          <div class="tone tone-3"><div class="tile-pattern"></div></div>
+          <div class="tone tone-4"><div class="tile-pattern"></div></div>
+          <div class="tone tone-5"><div class="tile-pattern"></div></div>
+          <div class="tone tone-6"><div class="tile-pattern"></div></div>
+        </div>
+        <div class="peek-window" id="peek-window">
+          <div class="peek-origin"><a class="peek-kai" href="#videos" aria-label="Watch the lost videos" tabindex="-1"><img src="assets/kai-dance-cutout.png" alt=""></a></div>
+          <span class="peek-label" aria-hidden="true">WATCH THE LOST VIDEOS</span>
+        </div>
+        <button class="legal-link" type="button" aria-haspopup="dialog" aria-controls="legal-info">Impressum</button>
+        <div class="hero-strip">
+          <div class="word-run"><h1 id="home-title"><span class="artist-title">KAIMAKESMUSIC</span><span data-i18n="banner">REMIX<span class="archive-serif join-left">ARCHIVE</span></span><span class="since-label">SINCE 2013</span></h1><span class="banner-repeat" aria-hidden="true"><span class="artist-title">KAIMAKESMUSIC</span><span data-i18n="banner">REMIX<span class="archive-serif join-left">ARCHIVE</span></span><span class="since-label">SINCE 2013</span></span><span class="banner-repeat" aria-hidden="true"><span class="artist-title">KAIMAKESMUSIC</span><span data-i18n="banner">REMIX<span class="archive-serif join-left">ARCHIVE</span></span><span class="since-label">SINCE 2013</span></span></div>
+        </div>
+      </section>
+      <section class="screen-pane guestbook-pane" data-page="guestbook" hidden aria-labelledby="guestbook-title">
+        <div class="guestbook-inner">
+          <header class="guestbook-heading"><h1 id="guestbook-title">GUESTBOOK</h1><p>Leave a message for Kai and other visitors.</p></header>
+          <form id="guestbook-form" class="guestbook-form">
+            <div class="guestbook-fields"><label>Name <input name="name" maxlength="50" required autocomplete="nickname"></label><label>Country <select name="country" id="guestbook-country" required><option value="">Select country</option></select></label></div>
+            <label>Message <textarea name="message" id="guestbook-message" maxlength="1000" required rows="4"></textarea></label>
+            <div class="guestbook-smileys" aria-label="Add a smiley"><button type="button" data-smiley=":)">:)</button><button type="button" data-smiley=";)">;)</button><button type="button" data-smiley=":D">:D</button><button type="button" data-smiley="&lt;3">&lt;3</button></div>
+            <button type="submit" class="metal-button guestbook-submit">SIGN GUESTBOOK</button>
+            <p id="guestbook-status" role="status" aria-live="polite"></p>
+          </form>
+          <h2 class="guestbook-entries-title">MESSAGES</h2><div id="guestbook-list" aria-live="polite"><p>Loading messages…</p></div>
+        </div>
+      </section>
+      <section class="screen-pane archive-pane" data-page="archive" hidden aria-labelledby="archive-title">
+        <div class="archive-photo" role="img" aria-label="Kai's music studio"></div>
+        <div class="archive-workspace">
+          <header class="archive-bar"><h1 id="archive-title" data-i18n="archive">ARCHIVE</h1><a href="https://rb.gy/vzc19h" target="_blank" rel="noopener noreferrer" data-i18n="openFolder">OPEN DOWNLOAD FOLDER</a></header>
+          <div class="archive-workbody">
+            <div class="archive-intro">
+              <h2>The KaiMakesMusic Archive.</h2>
+              <p>This archive contains over 10 years' worth of music, remixes and other files. While I've tried to make this archive as complete as possible, some files may still be missing. Others may have been removed from MediaFire due to copyright restrictions. In that case, feel free to browse the alternative archive hosted on MEGA.</p>
+              <a class="metal-button archive-mega" href="https://mega.nz/folder/Bocn3TBB#mfoiQH1Nwz7Q3LP63KGFKA" target="_blank" rel="noopener noreferrer">MEGA ARCHIVE</a>
+            </div>
+            <nav class="archive-categories" aria-label="Archive categories">
+              <button type="button" class="metal-button archive-tab selected" data-category="original" aria-pressed="true">ORIGINAL SONGS</button>
+              <button type="button" class="metal-button archive-tab" data-category="remixes" aria-pressed="false">REMIXES</button>
+              <button type="button" class="metal-button archive-tab" data-category="ai" aria-pressed="false">A.I. STUFF</button>
+              <button type="button" class="metal-button archive-tab" data-category="live" aria-pressed="false">LIVE VERSIONS</button>
+              <button type="button" class="metal-button archive-tab" data-category="tours" aria-pressed="false">FANMADE TOURS</button>
+              <button type="button" class="metal-button archive-tab" data-category="classics" aria-pressed="false">CLASSICS</button>
+              <button type="button" class="metal-button archive-tab" data-category="stems" aria-pressed="false">STEMS</button>
+              <button type="button" class="metal-button archive-tab" data-category="unsorted" aria-pressed="false">UNSORTED</button>
+              <button type="button" class="metal-button archive-tab" data-category="restored" aria-pressed="false">MJ RESTORED</button>
+            </nav>
+            <div class="archive-results">
+              <h2 id="archive-category-title">ORIGINAL SONGS</h2>
+              <label class="archive-search">SEARCH <input id="archive-search" type="search" autocomplete="off" placeholder="Search entire archive..."></label>
+              <p class="archive-file-count" id="archive-file-count" aria-live="polite"></p>
+              <div class="archive-sync-line"><p class="archive-sync-status" id="archive-sync-status" role="status"></p><button type="button" class="metal-button archive-refresh" id="archive-sync-button">REFRESH</button></div>
+              <div id="archive-downloads" class="archive-downloads"></div>
+              <div class="archive-all"><a href="https://www.mediafire.com/folder/79vms4w0biby6/Music" target="_blank" rel="noopener noreferrer">OPEN MEDIAFIRE FOLDER ↗</a><span data-i18n="collection">MEGA / COMPLETE COLLECTION</span><div><a href="https://rb.gy/vzc19h" target="_blank" rel="noopener noreferrer" data-i18n="openFolder">OPEN DOWNLOAD FOLDER</a><button type="button" id="copy-archive" data-i18n="copyLink">COPY LINK</button></div><span id="copy-status" role="status" class="copy-status"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="screen-pane restored-pane" data-page="restored" hidden aria-labelledby="restored-title">
+        <div class="restored-portrait" role="img" aria-label="Kai as a child holding a Michael Jackson collectible"></div>
+        <header class="restored-header">
+          <h1 id="restored-title">MJ RESTORED</h1>
+          <p>doing the estates work is what MJ fans do.</p>
+        </header>
+        <nav class="restored-tabs" aria-label="Restoration categories">
+          <button type="button" class="metal-button restored-tab selected" data-restored-tab="kai" aria-pressed="true" aria-controls="restored-kai">AUDIO RESTORED</button>
+          <button type="button" class="metal-button restored-tab" data-restored-tab="video" aria-pressed="false" aria-controls="restored-video">VIDEO RESTORED</button>
+          <button type="button" class="metal-button restored-tab" data-restored-tab="fans" aria-pressed="false" aria-controls="restored-fans">RESTORED BY FANS</button>
+        </nav>
+        <div class="restored-content" id="restored-kai" data-restored-panel="kai">
+            <article class="restored-project">
+              <h2>Bad Tour Rome 1988 — Remixed by Kai</h2>
+              <div class="restored-media">
+                <div class="restored-video-column">
+                  <div class="restored-media-label">VIDEO</div>
+                  <div class="restored-video-frame"><iframe data-restored-src="https://www.youtube-nocookie.com/embed/m_o1ZUvkBQY" title="Rome 1988 — YouTube video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>
+                  <a class="restored-outlink" href="https://www.youtube.com/watch?v=m_o1ZUvkBQY" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>
+                </div>
+                <div class="restored-playlist-column">
+                  <div class="restored-media-label">AUDIO PLAYLIST</div>
+                  <iframe class="restored-samply" data-restored-src="https://samply.app/embed/9e3fc59d-4c75-4872-a6f4-1d5f8b007f44" title="Rome 1988 — Samply audio playlist and artwork" loading="lazy" allow="autoplay; encrypted-media; clipboard-write; fullscreen" allowfullscreen></iframe>
+
+                </div>
+              </div>
+
+              <div class="restored-downloads" aria-label="Project downloads"><span class="restored-downloads-label">DOWNLOADS</span><div class="restored-download-actions"><a class="metal-button restored-download" href="https://samply.app/p/9e3fc59d-4c75-4872-a6f4-1d5f8b007f44" target="_blank" rel="noopener noreferrer">HQ AUDIO DOWNLOAD · SAMPLY</a></div></div>
+            </article>
+            <article class="restored-project">
+              <h2>Victory Tour Toronto 1984 — Restored</h2>
+              <div class="restored-media">
+                <div class="restored-video-column">
+                  <div class="restored-media-label">VIDEO</div>
+                  <div class="restored-video-frame"><iframe data-restored-src="https://www.youtube-nocookie.com/embed/cWVOJ9w8OU4" title="Toronto 1984 — YouTube video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>
+                  <a class="restored-outlink" href="https://www.youtube.com/watch?v=cWVOJ9w8OU4" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>
+                </div>
+                <div class="restored-playlist-column">
+                  <div class="restored-media-label">AUDIO PLAYLIST</div>
+                  <iframe class="restored-samply" data-restored-src="https://samply.app/embed/9QY0C7UYlH3yMITE5bLX?si=67ADUuMrEMNVVNkRgVmWjedwZzD3" title="Toronto 1984 — Samply audio playlist and artwork" loading="lazy" allow="autoplay; encrypted-media; clipboard-write; fullscreen" allowfullscreen></iframe>
+
+                </div>
+              </div>
+
+              <div class="restored-downloads" aria-label="Project downloads"><span class="restored-downloads-label">DOWNLOADS</span><div class="restored-download-actions"><a class="metal-button restored-download" href="https://samply.app/p/9QY0C7UYlH3yMITE5bLX?si=67ADUuMrEMNVVNkRgVmWjedwZzD3" target="_blank" rel="noopener noreferrer">HQ AUDIO DOWNLOAD · SAMPLY</a></div></div>
+            </article>
+            <article class="restored-project">
+              <h2>30th Anniversary 2001 — Kai’s 2026 Remix</h2><p class="restored-description">Not only did we restore the whole audio of this tv broadcast but also the video footage with the lastest ai technology, AI expanded to widescreen, color graded, included many scenes that were originally cut out on the broadcast in 2001, and so on. Also remixed in dolby atmos.</p>
+              <div class="restored-media">
+                <div class="restored-video-column">
+                  <div class="restored-media-label">VIDEO</div>
+                  <div class="restored-video-frame"><iframe data-restored-src="https://www.youtube-nocookie.com/embed/M4wddJ1tMAc" title="30th Anniversary 2001 — YouTube video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>
+                  <a class="restored-outlink" href="https://www.youtube.com/watch?v=M4wddJ1tMAc" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>
+
+                </div>
+                <div class="restored-playlist-column">
+                  <div class="restored-media-label">AUDIO PLAYLIST</div>
+                  <iframe class="restored-samply" data-restored-src="https://samply.app/embed/08473036-46d4-4f11-bb5c-d1553aafb6ab" title="30th Anniversary 2001 — Samply audio playlist and artwork" loading="lazy" allow="autoplay; encrypted-media; clipboard-write; fullscreen" allowfullscreen></iframe>
+
+                </div>
+              </div>
+
+              <div class="restored-downloads" aria-label="Project downloads"><span class="restored-downloads-label">DOWNLOADS</span><div class="restored-download-actions"><a class="metal-button restored-download" href="https://drive.google.com/drive/u/1/folders/1HZk748NHOGhwbmdVJWHemZtPMppEX4Gf" target="_blank" rel="noopener noreferrer">HQ AUDIO DOWNLOAD WAV</a><a class="metal-button restored-download" href="https://transfer.it/t/fM0M4F5TCDjS" target="_blank" rel="noopener noreferrer">DOWNLOAD VIDEO (4K HDR DOLBY ATMOS)</a></div></div>
+            </article>
+        </div>
+        <div class="restored-content restored-fans" id="restored-video" data-restored-panel="video" hidden><div class="restored-fans-heading"><h2>VIDEO RESTORED</h2></div><div class="restored-fan-grid"><article class="restored-fan-card"><div class="restored-video-frame restored-fan-frame"><button type="button" class="restored-fan-play" aria-label="Play restored video 1" data-fan-video="uurAeIum5mw" data-start="0" data-title="Restored video 1"><img src="https://i.ytimg.com/vi/uurAeIum5mw/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button></div><div class="restored-fan-meta"><a class="restored-outlink" href="https://www.youtube.com/watch?v=uurAeIum5mw" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div></article><article class="restored-fan-card"><div class="restored-video-frame restored-fan-frame"><button type="button" class="restored-fan-play" aria-label="Play restored video 2" data-fan-video="O1aBnWNcZ88" data-start="0" data-title="Restored video 2"><img src="https://i.ytimg.com/vi/O1aBnWNcZ88/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button></div><div class="restored-fan-meta"><a class="restored-outlink" href="https://www.youtube.com/watch?v=O1aBnWNcZ88" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div></article><article class="restored-fan-card"><div class="restored-video-frame restored-fan-frame"><button type="button" class="restored-fan-play" aria-label="Play restored video 3" data-fan-video="RTKBrsADBu0" data-start="0" data-title="Restored video 3"><img src="https://i.ytimg.com/vi/RTKBrsADBu0/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button></div><div class="restored-fan-meta"><a class="restored-outlink" href="https://www.youtube.com/watch?v=RTKBrsADBu0" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div></article><article class="restored-fan-card"><div class="restored-video-frame restored-fan-frame"><button type="button" class="restored-fan-play" aria-label="Play restored video 4" data-fan-video="4X9_PnOzwS8" data-start="0" data-title="Restored video 4"><img src="https://i.ytimg.com/vi/4X9_PnOzwS8/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button></div><div class="restored-fan-meta"><a class="restored-outlink" href="https://www.youtube.com/watch?v=4X9_PnOzwS8" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div></article><article class="restored-fan-card"><div class="restored-video-frame restored-fan-frame"><button type="button" class="restored-fan-play" aria-label="Play restored video 5" data-fan-video="Tm8jwHVkiIQ" data-start="0" data-title="Restored video 5"><img src="https://i.ytimg.com/vi/Tm8jwHVkiIQ/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button></div><div class="restored-fan-meta"><a class="restored-outlink" href="https://www.youtube.com/watch?v=Tm8jwHVkiIQ" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div></article></div></div>
+        <div class="restored-content restored-fans" id="restored-fans" data-restored-panel="fans" hidden>
+          <div class="restored-fans-heading"><h2>Restored by Fans</h2><p>because theres so many fans doing the estates work!</p></div>
+          <div class="restored-fans-group"><h3>MJJRE</h3><a class="metal-button restored-channel" href="https://www.youtube.com/@MJJRE" target="_blank" rel="noopener noreferrer">VISIT CHANNEL</a></div>
+          <div class="restored-fan-grid">
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson - She&#x27;s Out Of My Life - 8K | Dolby Atmos" data-fan-video="bE4CDj6lOGk" data-start="0" data-title="Michael Jackson - She&#x27;s Out Of My Life - 8K | Dolby Atmos"><img src="https://i.ytimg.com/vi/bE4CDj6lOGk/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson - She&#x27;s Out Of My Life - 8K | Dolby Atmos</h3>
+                <div class="restored-fan-meta"><span>MJJRE</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=bE4CDj6lOGk" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson - Rock With You - 8K | Dolby Atmos" data-fan-video="WG9ssPqo2MI" data-start="0" data-title="Michael Jackson - Rock With You - 8K | Dolby Atmos"><img src="https://i.ytimg.com/vi/WG9ssPqo2MI/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson - Rock With You - 8K | Dolby Atmos</h3>
+                <div class="restored-fan-meta"><span>MJJRE</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=WG9ssPqo2MI" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson - Don&#x27;t Stop &#x27;Til You Get Enough - 8K | Dolby Atmos" data-fan-video="u3NQvbVquIk" data-start="0" data-title="Michael Jackson - Don&#x27;t Stop &#x27;Til You Get Enough - 8K | Dolby Atmos"><img src="https://i.ytimg.com/vi/u3NQvbVquIk/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson - Don&#x27;t Stop &#x27;Til You Get Enough - 8K | Dolby Atmos</h3>
+                <div class="restored-fan-meta"><span>MJJRE</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=u3NQvbVquIk" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+          </div>
+          <div class="restored-fans-group"><h3>MORE FAN RESTORATIONS</h3></div>
+          <div class="restored-fan-grid">
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play MICHAEL JACKSON | MTV INTERVIEW (1999) | 4K UPSCALED" data-fan-video="a_agk8oerPc" data-start="452" data-title="MICHAEL JACKSON | MTV INTERVIEW (1999) | 4K UPSCALED"><img src="https://i.ytimg.com/vi/a_agk8oerPc/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>MICHAEL JACKSON | MTV INTERVIEW (1999) | 4K UPSCALED</h3>
+                <div class="restored-fan-meta"><span>peach restores</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=a_agk8oerPc&amp;t=452s" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson - Billie Jean (4K Restoration)" data-fan-video="j3MsrFa_nGg" data-start="0" data-title="Michael Jackson - Billie Jean (4K Restoration)"><img src="https://i.ytimg.com/vi/j3MsrFa_nGg/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson - Billie Jean (4K Restoration)</h3>
+                <div class="restored-fan-meta"><span>peach restores</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=j3MsrFa_nGg" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson - Bad (1987) 4K Remastered" data-fan-video="xVhiwgwN9FM" data-start="0" data-title="Michael Jackson - Bad (1987) 4K Remastered"><img src="https://i.ytimg.com/vi/xVhiwgwN9FM/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson - Bad (1987) 4K Remastered</h3>
+                <div class="restored-fan-meta"><span>Cine4K</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=xVhiwgwN9FM" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+              <article class="restored-fan-card">
+                <div class="restored-video-frame restored-fan-frame">
+                  <button type="button" class="restored-fan-play" aria-label="Play Michael Jackson-WBSS Live In Bucharest(Ultimate Quality)" data-fan-video="Yu0KhreAGTk" data-start="0" data-title="Michael Jackson-WBSS Live In Bucharest(Ultimate Quality)"><img src="https://i.ytimg.com/vi/Yu0KhreAGTk/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></button>
+                </div>
+                <h3>Michael Jackson-WBSS Live In Bucharest(Ultimate Quality)</h3>
+                <div class="restored-fan-meta"><span>Cole Campbell</span><a class="restored-outlink" href="https://www.youtube.com/watch?v=Yu0KhreAGTk" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a></div>
+              </article>
+          </div>
+        </div>
+      </section>
+      <section class="screen-pane videos-pane" data-page="videos" hidden aria-labelledby="videos-title">
+        <header class="videos-header"><div><h1 id="videos-title">THE LOST VIDEOS</h1><p>FROM THE ODYSEE ARCHIVE</p></div><a href="#home" class="metal-button videos-back">← HOME</a></header>
+        <div class="videos-content"><label class="videos-search">SEARCH VIDEOS <input id="video-search" type="search" autocomplete="off" placeholder="Search..."></label><p class="videos-count" id="videos-count" aria-live="polite"></p><div id="videos-list"></div></div>
+      </section>
+      <section class="screen-pane content-pane" data-page="contact" hidden aria-labelledby="contact-title">
+        <div class="content-panel">
+          <div class="page-header">
+            <div class="page-icon contact-mark" aria-hidden="true"><span>✉</span></div>
+            <div><h1 id="contact-title" data-i18n="contact">CONTACT</h1><p data-i18n="contactIntro">Have a question about a remix, a missing file or a project?</p></div>
+          </div>
+          <article class="download-panel contact-card">
+            <div class="contact-details"><h2 data-i18n="getInTouch">Get in touch</h2><p><a class="contact-email" href="mailto:kaimakesmusic93@gmail.com">kaimakesmusic93@gmail.com</a></p>
+              <p class="booking-note" lang="en">I’m a musician and music producer. Wanna hire me? Visit <a href="https://danzberg-music.de/" target="_blank" rel="noopener noreferrer">Danzberg-music.de</a>.</p>
+            </div>
+            <form class="contact-form" action="https://formsubmit.co/kaimakesmusic93@gmail.com" method="POST" target="_blank" rel="noopener" aria-describedby="contact-privacy">
+              <input type="hidden" name="_subject" value="KaiMakesMusic Archive — Contact">
+              <input type="hidden" name="_template" value="table">
+              <div class="contact-field-pair">
+                <label><span data-i18n="formName">Your name</span><input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+                <label><span data-i18n="formEmail">Your email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+              </div>
+              <label><span data-i18n="formSubject">Subject</span><input type="text" name="subject" required maxlength="160"></label>
+              <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+              <div class="contact-form-footer">
+                <button class="metal-button contact-send" type="submit" data-i18n="formSend">SEND MESSAGE</button>
+                <p id="contact-privacy"><span data-i18n="formPrivacy">Messages are sent via FormSubmit. A new tab opens for spam protection and confirmation.</span> <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer" data-i18n="formPrivacyLink">Privacy policy</a></p>
+              </div>
+            </form>
+          </article>
+        </div>
+      </section>
+    </div>
+    <footer class="control-deck reference-deck">
+      <section class="audio-player hardware-player" aria-label="Music player">
+        <div class="hardware-controls">
+          <button type="button" class="hardware-button hardware-load" id="load-audio" aria-label="Load local MP3 files" title="Load local MP3 files" data-i18n-aria="loadFiles" data-i18n-title="loadFiles"><span class="folder-mini" aria-hidden="true"></span></button>
+          <button type="button" class="hardware-button play-button hardware-play" id="toggle-play" aria-label="Play" data-i18n-aria="play" disabled><span class="play-symbol" aria-hidden="true"></span></button>
+          <div class="skip-stack">
+            <button type="button" class="hardware-button hardware-skip" id="previous-track" aria-label="Previous track" data-i18n-aria="previous" disabled><span class="track-skip prev" aria-hidden="true"></span></button>
+            <button type="button" class="hardware-button hardware-skip" id="next-track" aria-label="Next track" data-i18n-aria="next" disabled><span class="track-skip next" aria-hidden="true"></span></button>
+          </div>
+          <span class="player-status-lamp" id="player-lamp" aria-hidden="true"></span>
+          <input type="file" id="audio-files" accept=".mp3,audio/mpeg,audio/*" multiple hidden>
+          <div class="sr-only" id="audio-status" aria-live="polite"></div>
+          <audio id="audio" preload="none"></audio>
+        </div>
+        <div class="speaker-grille" aria-label="I love MJ"><div class="speaker-cone"></div><span class="speaker-emblem" aria-hidden="true"><span class="emblem-heart">♥</span><span class="emblem-words"><span>I</span><span>LOVE</span><span>MJ</span></span></span></div>
+      </section>
+      <nav class="metal-nav hardware-nav" aria-label="Main navigation">
+        <a href="#home" class="metal-button nav-button selected menu-home" data-nav="home"><span class="nav-label" data-i18n="home">HOME</span></a>
+        <a href="#archive" class="metal-button nav-button menu-archive" data-nav="archive"><span class="nav-label" data-i18n="archive">ARCHIVE</span></a>
+        <a href="#restored" class="metal-button nav-button menu-restored" data-nav="restored"><span class="nav-label">RESTORED</span></a>
+
+        <a href="#contact" class="metal-button nav-button menu-contact" data-nav="contact"><span class="nav-label" data-i18n="contact">CONTACT</span></a>
+        <a href="#guestbook" class="metal-button nav-button menu-guestbook" data-nav="guestbook"><span class="nav-label">GUESTBOOK</span></a>
+        <a class="social-icon social-youtube" href="https://www.youtube.com/@KaiMakesMusic4" target="_blank" rel="noopener noreferrer" aria-label="YouTube channel" title="YouTube"><span aria-hidden="true" class="youtube-mark">▶</span></a>
+        <a class="social-icon social-kofi" href="https://ko-fi.com/behindthemaskmusic" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi" title="Ko-fi"><span aria-hidden="true" class="kofi-mark">☕ <b>Ko-fi</b></span></a>
+        <div class="player-screen hardware-lcd" role="status"><span class="track-title" id="track-title">NO TRACK LOADED</span><span id="time-display">0:00</span></div>
+        <div class="seek-channel">
+          <div class="scale-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Track progress" data-i18n-aria="seek" disabled>
+        </div>
+      </nav>
+      <div class="knob-bank">
+        <div class="volume-bank">
+          <label for="volume" data-i18n="volume">VOLUME</label>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.7" aria-label="Volume" data-i18n-aria="volume">
+          <button type="button" class="hardware-button repeat-button" id="repeat-toggle" aria-pressed="false" aria-label="Repeat track" data-i18n-aria="repeat" data-i18n-title="repeat">↻</button>
+        </div>
+        <div class="indicator-stack" aria-hidden="true"><span class="metal-indicator" id="play-indicator"></span><span class="metal-indicator" id="repeat-indicator"></span></div>
+      </div>
+      <div class="deck-meter" aria-label="Audio visualizer">
+        <div class="meter-display" id="meter" aria-hidden="true">
+          <canvas id="scope-canvas" width="160" height="112" aria-hidden="true"></canvas>
+        </div>
+        <div class="meter-modes" role="group" aria-label="Visualizer display mode">
+          <button type="button" class="meter-mode" id="show-meter" aria-pressed="true" data-i18n-aria="meterMode" data-i18n-title="meterMode"><span>METER</span><span class="meter-glyph meter-needle" aria-hidden="true"></span></button>
+          <button type="button" class="meter-mode" id="show-scope" aria-pressed="false" data-i18n-aria="scopeMode" data-i18n-title="scopeMode"><span>SCOPE</span><span class="meter-glyph scope-wave" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <dialog class="video-dialog" id="video-dialog" aria-labelledby="video-dialog-title">
+    <div class="video-modal-head"><h2 id="video-dialog-title"></h2><button type="button" class="metal-button video-close" id="video-close" aria-label="Close video">✕</button></div>
+    <div class="video-frame" id="video-frame"></div>
+    <a id="video-external" target="_blank" rel="noopener noreferrer">OPEN ON ODYSEE ↗</a>
+  </dialog>
+  <script src="assets/translations.js"></script>
+  <script src="assets/i18n.js"></script>
+  <script src="music/playlist.js"></script>
+  <script src="assets/archive-data.js?v=restored-20261217"></script>
+  <script src="assets/archive-sync.js?v=restored-20261217"></script>
+  <script src="assets/odysee-videos.js"></script>
+  <script src="assets/archive-mega.js?v=tours-1"></script>
+  <script src="assets/player.js?v=four-fixes-1"></script>
+  <dialog id="legal-info" aria-labelledby="legal-title" lang="de">
+    <h2 id="legal-title">Impressum</h2>
+    <p>Betreiber dieser privaten Website</p>
+    <address>Kai Danzberg<br>Trojanstr. 1<br>30177 Hannover<br>Germany</address>
+    <p><a href="mailto:kaimakesmusic93@gmail.com">kaimakesmusic93@gmail.com</a></p>
+    <form method="dialog"><button autofocus>Schließen</button></form>
+  </dialog>
+  <script src="assets/legal.js"></script>
+  <script src="assets/guestbook.js?v=1"></script>
+</body>
+</html>
